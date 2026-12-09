@@ -1,20 +1,20 @@
 {
-  "name": "yai_loguru_support",
-  "package": "yai-loguru-support",
-  "version": "1.0.0",
-  "title": "مكتبة yai_loguru_support — مكتبة yai_loguru_support للغة APL للغة APL",
-  "description": "مكتبة yai_loguru_support للغة APL. كلمات عربية للغة APL تلف حزمة yai_loguru_support.",
-  "entry": "yai_loguru_support_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "yai-loguru-support"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "yai_loguru_support"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-yai_loguru_support"
+ "name": "yai_loguru_support",
+ "package": "yai-loguru-support",
+ "version": "1.0.0",
+ "title": "مكتبة yai_loguru_support للغة APL",
+ "description": "مكتبة yai_loguru_support للغة APL. كلمات عربية للغة APL تلف حزمة yai_loguru_support.",
+ "entry": "yai_loguru_support_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "yai-loguru-support"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "yai_loguru_support"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-yai_loguru_support"
 }
